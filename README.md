@@ -24,13 +24,13 @@ MySQL Workbench
 ## Results
 
 ### Employees Table
-![Employees](screenshots/SQL-Employees_Table.PNG)
+![Employees](screenshots/SQL-Employees%20Table.PNG)
 
 ### Salary Category
-![Salary Category](screenshots/SQL-Salary_Category.PNG)
+![Salary Category](screenshots/SQL-Salary%20Category.PNG)
 
 ### Total Revenue by Product
-![Total Revenue](screenshots/SQL-Total_Revenue.PNG)
+![Total Revenue](screenshots/SQL-Total%20Revenue.PNG)
 
 ### Customer Spending
-![Customer Spending](screenshots/SQL-Customer_Spending.PNG)
+![Customer Spending](screenshots/SQL-Customer%20Spending.PNG)
