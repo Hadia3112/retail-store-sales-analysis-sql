@@ -20,3 +20,17 @@ A multi-table SQL project analyzing retail store data.
 
 ## Tools
 MySQL Workbench
+
+## Results
+
+### Employees Table
+![Employees](screenshots/SQL-Employees_Table.PNG)
+
+### Salary Category
+![Salary Category](screenshots/SQL-Salary_Category.PNG)
+
+### Total Revenue by Product
+![Total Revenue](screenshots/SQL-Total_Revenue.PNG)
+
+### Customer Spending
+![Customer Spending](screenshots/SQL-Customer_Spending.PNG)
